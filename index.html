@@ -4,9 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#241713">
-  <meta name="description" content="کیک و اهری اوماج؛ ارائه انواع شیرینی، کیک و محصولات تازه و خوشمزه.">
-  <title>کیک و اهری اوماج | طعم اصالت و تازگی</title>
+  <meta name="theme-color" content="#21150f">
+
+  <meta name="google-site-verification" content="Z-sIN9miFtsIRNZiiIsJnd9kAvCrGpdi17w-c4WLLaw" />
+
+  <title>کیک و اهری اوماج | طعم شیرین تازگی</title>
+  <meta name="description" content="قنادی کیک و اهری اوماج؛ عرضه انواع کیک، شیرینی و محصولات تازه با کیفیت. ثبت استعلام سفارش و تماس با ما.">
+  <meta name="keywords" content="کیک اهری، اوماج، کیک یزدی، شیرینی، قنادی، کیک صبحانه">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +18,14 @@
 
   <style>
     :root {
-      --dark: #241713;
-      --brown: #56372b;
-      --gold: #c69b58;
-      --cream: #fffaf1;
-      --light: #f5ecdf;
-      --text: #392820;
-      --muted: #82736a;
-      --white: #ffffff;
+      --bg: #21150f;
+      --bg-soft: #2b1c14;
+      --card: #332219;
+      --gold: #d7ad62;
+      --gold-light: #f0d49b;
+      --text: #fff8ed;
+      --muted: #c6b5a2;
+      --border: rgba(215, 173, 98, .22);
     }
 
     * {
@@ -35,8 +39,8 @@
     }
 
     body {
-      font-family: "Vazirmatn", Tahoma, sans-serif;
-      background: var(--cream);
+      font-family: "Vazirmatn", sans-serif;
+      background: var(--bg);
       color: var(--text);
       line-height: 1.9;
     }
@@ -47,7 +51,7 @@
     }
 
     button, input, select, textarea {
-      font: inherit;
+      font-family: inherit;
     }
 
     .container {
@@ -55,13 +59,18 @@
       margin: auto;
     }
 
+    .top-line {
+      height: 4px;
+      background: linear-gradient(90deg, #8b5e25, #f0d49b, #b27b32);
+    }
+
     header {
-      background: rgba(36, 23, 19, .97);
-      color: white;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 5px 25px rgba(0,0,0,.12);
+      background: rgba(33, 21, 15, .95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
     .navbar {
@@ -73,48 +82,37 @@
     }
 
     .brand {
+      color: var(--gold-light);
+      font-size: 21px;
+      font-weight: 900;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 10px;
+      color: var(--muted);
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-size: 19px;
-      font-weight: 800;
-    }
-
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 25px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 27px;
-    }
-
-    nav a {
-      color: #eee2d5;
+      gap: 28px;
+      color: var(--muted);
       font-size: 14px;
-      transition: .25s;
     }
 
-    nav a:hover {
-      color: var(--gold);
+    .nav-links a:hover {
+      color: var(--gold-light);
     }
 
-    .menu-button {
-      display: none;
-      border: 1px solid #80634d;
-      color: white;
-      background: transparent;
-      border-radius: 8px;
-      padding: 6px 12px;
-      cursor: pointer;
+    .nav-call {
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      border-radius: 30px;
+      padding: 8px 18px;
+      font-size: 13px;
     }
 
     .hero {
@@ -122,29 +120,31 @@
       display: flex;
       align-items: center;
       text-align: center;
-      color: white;
-      background:
-        radial-gradient(ellipse at 50% 20%, rgba(198,155,88,.19), transparent 55%),
-        linear-gradient(135deg, #241713, #503326 60%, #241713);
       position: relative;
       overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 30%, rgba(161, 104, 43, .23), transparent 60%),
+        linear-gradient(140deg, #21150f, #382316 55%, #21150f);
     }
 
-    .hero::before, .hero::after {
-      content: "✦";
+    .hero::before,
+    .hero::after {
+      content: "";
       position: absolute;
-      color: rgba(198,155,88,.22);
-      font-size: 180px;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(215, 173, 98, .13);
+      border-radius: 50%;
     }
 
     .hero::before {
-      top: 15px;
-      right: 7%;
+      top: -130px;
+      right: -90px;
     }
 
     .hero::after {
-      bottom: 10px;
-      left: 7%;
+      bottom: -150px;
+      left: -90px;
     }
 
     .hero-content {
@@ -152,14 +152,13 @@
       z-index: 1;
       max-width: 760px;
       margin: auto;
-      padding: 90px 0;
+      padding: 80px 0;
     }
 
     .eyebrow {
       color: var(--gold);
-      letter-spacing: 2px;
       font-size: 13px;
-      font-weight: 700;
+      letter-spacing: 3px;
       margin-bottom: 18px;
     }
 
@@ -167,50 +166,50 @@
       font-size: clamp(32px, 6vw, 58px);
       line-height: 1.5;
       font-weight: 900;
-      margin-bottom: 15px;
-    }
-
-    .hero h1 span {
-      color: var(--gold);
+      color: var(--gold-light);
+      margin-bottom: 18px;
     }
 
     .hero p {
-      color: #e4d8cc;
-      font-size: 17px;
       max-width: 600px;
-      margin: 0 auto 30px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 16px;
     }
 
-    .button {
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border: 0;
-      border-radius: 8px;
       padding: 12px 25px;
-      cursor: pointer;
+      border-radius: 30px;
       font-weight: 700;
       transition: .25s;
+      cursor: pointer;
+      border: none;
     }
 
-    .button-gold {
-      background: var(--gold);
-      color: #241713;
+    .btn-gold {
+      background: linear-gradient(135deg, #f0d49b, #c18a3d);
+      color: #28190e;
     }
 
-    .button-gold:hover {
-      background: #e0b875;
-      transform: translateY(-2px);
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
     }
 
-    .button-outline {
-      color: white;
-      border: 1px solid rgba(255,255,255,.55);
-      margin-right: 9px;
-    }
-
-    .button-outline:hover {
-      background: rgba(255,255,255,.1);
+    .btn:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.08);
     }
 
     section {
@@ -222,16 +221,16 @@
       margin-bottom: 42px;
     }
 
-    .section-heading small {
+    .section-heading span {
       color: var(--gold);
-      font-weight: 800;
-      font-size: 13px;
+      font-size: 12px;
+      letter-spacing: 2px;
     }
 
     .section-heading h2 {
       font-size: clamp(25px, 4vw, 36px);
-      color: var(--dark);
-      margin-top: 5px;
+      color: var(--gold-light);
+      margin-top: 7px;
     }
 
     .section-heading p {
@@ -241,102 +240,78 @@
     }
 
     .about {
-      background: var(--white);
+      background: var(--bg-soft);
     }
 
-    .about-content {
-      max-width: 790px;
+    .about-box {
+      max-width: 850px;
       margin: auto;
       text-align: center;
+      padding: 35px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: rgba(255,255,255,.025);
     }
 
-    .about-content p {
-      color: #706158;
-      font-size: 16px;
-      line-height: 2.4;
+    .about-box p {
+      color: var(--muted);
+      font-size: 15px;
     }
 
-    .about-symbol {
-      width: 75px;
-      height: 75px;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      border-radius: 50%;
-      margin: 0 auto 22px;
-      display: grid;
-      place-items: center;
-      font-size: 35px;
-    }
-
-    .products {
-      background: var(--cream);
-    }
-
-    .product-grid {
+    .products-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 17px;
+      gap: 18px;
     }
 
-    .product-card {
-      background: white;
-      border: 1px solid #eee2d4;
-      border-radius: 13px;
+    .product {
+      background: linear-gradient(145deg, #38261b, #2b1c14);
+      border: 1px solid var(--border);
+      border-radius: 17px;
       padding: 25px 15px;
       text-align: center;
       transition: .25s;
     }
 
-    .product-card:hover {
-      transform: translateY(-5px);
+    .product:hover {
+      transform: translateY(-6px);
       border-color: var(--gold);
-      box-shadow: 0 12px 30px rgba(65,40,25,.07);
     }
 
     .product-icon {
-      width: 52px;
-      height: 52px;
-      margin: 0 auto 12px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      margin: 0 auto 13px;
       display: grid;
       place-items: center;
-      border-radius: 50%;
-      background: #f7eddf;
-      color: var(--brown);
-      font-size: 23px;
+      background: rgba(215, 173, 98, .12);
+      color: var(--gold-light);
+      font-size: 25px;
     }
 
-    .product-card h3 {
+    .product h3 {
       font-size: 16px;
-      color: var(--brown);
+      color: var(--gold-light);
     }
 
-    .product-card p {
-      color: var(--muted);
+    .product p {
       font-size: 12px;
+      color: var(--muted);
       margin-top: 5px;
     }
 
-    .order-section {
-      background: var(--dark);
-      color: white;
+    .order {
+      background: var(--bg-soft);
     }
 
-    .order-section .section-heading h2 {
-      color: white;
-    }
-
-    .order-section .section-heading p {
-      color: #c9b8a9;
-    }
-
-    .order-box {
+    .order-wrapper {
       max-width: 760px;
       margin: auto;
       padding: 35px;
-      background: #fffaf1;
-      color: var(--text);
-      border-radius: 15px;
-      box-shadow: 0 20px 50px rgba(0,0,0,.18);
+      background: #2a1b13;
+      border: 1px solid var(--border);
+      border-radius: 22px;
     }
 
     .form-grid {
@@ -356,29 +331,36 @@
     }
 
     .field label {
+      color: var(--gold-light);
       font-size: 13px;
-      font-weight: 700;
-      color: #4a352a;
     }
 
-    .field input, .field select, .field textarea {
+    .field input,
+    .field select,
+    .field textarea {
       width: 100%;
+      background: #1e130e;
+      border: 1px solid var(--border);
+      border-radius: 10px;
       padding: 12px 13px;
-      border: 1px solid #dfd1c1;
-      background: white;
-      border-radius: 7px;
-      outline: none;
       color: var(--text);
+      outline: none;
+      font-size: 14px;
     }
 
-    .field input:focus, .field select:focus, .field textarea:focus {
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
       border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(198,155,88,.12);
     }
 
     .field textarea {
-      min-height: 105px;
+      min-height: 100px;
       resize: vertical;
+    }
+
+    .field select option {
+      background: #2b1c14;
     }
 
     .form-submit {
@@ -388,277 +370,263 @@
     }
 
     .form-note {
-      color: #83766d;
+      color: var(--muted);
       font-size: 12px;
       margin-top: 13px;
       text-align: center;
     }
 
-    .contact {
-      background: white;
-    }
-
     .contact-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-      max-width: 850px;
-      margin: auto;
+      gap: 18px;
     }
 
     .contact-card {
-      border: 1px solid #eee2d4;
-      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
       padding: 25px;
       text-align: center;
     }
 
-    .contact-card .product-icon {
-      margin-bottom: 10px;
-    }
-
     .contact-card h3 {
-      color: var(--brown);
-      font-size: 16px;
-      margin-bottom: 7px;
+      color: var(--gold-light);
+      margin-bottom: 9px;
+      font-size: 17px;
     }
 
-    .contact-card p, .contact-card a {
-      font-size: 14px;
+    .contact-card p {
       color: var(--muted);
+      font-size: 14px;
     }
 
-    .contact-card a:hover {
+    .contact-card a {
       color: var(--gold);
     }
 
     footer {
-      background: #190f0c;
-      color: #d7c7b9;
+      border-top: 1px solid var(--border);
+      padding: 27px 0;
       text-align: center;
-      padding: 30px 15px;
-      font-size: 13px;
+      color: var(--muted);
+      font-size: 12px;
+      background: #1a100c;
     }
 
     footer strong {
-      color: var(--gold);
-    }
-
-    .footer-note {
-      margin-top: 7px;
-      color: #9c8b7e;
-      font-size: 11px;
+      color: var(--gold-light);
     }
 
     @media (max-width: 800px) {
-      .product-grid {
+      .products-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
-      nav {
+      .nav-links {
+        gap: 13px;
+        font-size: 12px;
+      }
+
+      .nav-call {
         display: none;
-        position: absolute;
-        top: 78px;
-        right: 0;
-        left: 0;
-        padding: 20px 5%;
-        background: var(--dark);
-        flex-direction: column;
-        align-items: stretch;
-        gap: 15px;
-        border-top: 1px solid #594437;
-      }
-
-      nav.open {
-        display: flex;
-      }
-
-      .menu-button {
-        display: block;
-      }
-
-      .hero {
-        min-height: 520px;
       }
     }
 
-    @media (max-width: 550px) {
+    @media (max-width: 560px) {
+      .navbar {
+        min-height: 68px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+
+      .brand {
+        font-size: 18px;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: center;
+        padding-bottom: 5px;
+      }
+
+      .hero {
+        min-height: 510px;
+      }
+
       section {
         padding: 65px 0;
       }
 
-      .brand {
-        font-size: 15px;
+      .products-grid {
+        gap: 11px;
       }
 
-      .brand-mark {
-        width: 39px;
-        height: 39px;
+      .product {
+        padding: 20px 10px;
       }
 
-      .hero p {
-        font-size: 14px;
-      }
-
-      .form-grid, .contact-grid {
+      .form-grid,
+      .contact-grid {
         grid-template-columns: 1fr;
       }
 
-      .order-box {
-        padding: 23px 17px;
+      .order-wrapper {
+        padding: 22px 16px;
       }
 
-      .button-outline {
-        margin-right: 0;
-        margin-top: 10px;
+      .about-box {
+        padding: 23px 17px;
       }
     }
   </style>
 </head>
 
 <body>
+  <div class="top-line"></div>
 
   <header>
     <div class="container navbar">
       <a class="brand" href="#home">
-        <span class="brand-mark">ا</span>
-        <span>کیک و اهری اوماج</span>
+        کیک و اهری اوماج
+        <small>CAKE & SWEET</small>
       </a>
 
-      <button class="menu-button" id="menuButton" type="button" aria-label="باز کردن منو">
-        ☰
-      </button>
-
-      <nav id="mainNav">
-        <a href="#home">صفحه اصلی</a>
+      <nav class="nav-links">
+        <a href="#home">خانه</a>
         <a href="#about">درباره ما</a>
         <a href="#products">محصولات</a>
-        <a href="#order">استعلام قیمت</a>
-        <a href="#contact">تماس با ما</a>
+        <a href="#order">استعلام سفارش</a>
+        <a href="#contact">تماس</a>
       </nav>
+
+      <a class="nav-call" href="tel:09146163326">تماس با ما</a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="container hero-content">
-        <div class="eyebrow">طعم اصالت، عطر تازگی</div>
-        <h1>به دنیای خوشمزه <span>کیک و اهری اوماج</span> خوش آمدید</h1>
+        <div class="eyebrow">طعم شیرین لحظه‌های خوب</div>
+        <h1>کیک و اهری اوماج</h1>
         <p>
-          همراه شما با مجموعه‌ای از شیرینی‌ها و محصولات خوش‌طعم؛
-          برای لحظه‌هایی شیرین‌تر و به‌یادماندنی‌تر.
+          کیفیت، تازگی و طعمی به‌یادماندنی؛
+          همراه شما در لحظه‌های شیرین زندگی.
         </p>
-        <a class="button button-gold" href="#products">مشاهده محصولات</a>
-        <a class="button button-outline" href="#order">استعلام قیمت</a>
+
+        <div class="hero-buttons">
+          <a class="btn btn-gold" href="#products">مشاهده محصولات</a>
+          <a class="btn btn-outline" href="#order">استعلام سفارش</a>
+        </div>
       </div>
     </section>
 
     <section class="about" id="about">
       <div class="container">
         <div class="section-heading">
-          <small>داستان ما</small>
-          <h2>درباره کیک و اهری اوماج</h2>
-          <p>شیرینی لحظه‌های خوب زندگی</p>
+          <span>ABOUT US</span>
+          <h2>درباره قنادی ما</h2>
+          <p>شیرینی لحظه‌های شما، افتخار ماست.</p>
         </div>
 
-        <div class="about-content">
-          <div class="about-symbol">✦</div>
+        <div class="about-box">
           <p>
-            در کیک و اهری اوماج تلاش می‌کنیم با ارائه محصولات متنوع و خوش‌طعم،
-            همراه لحظه‌های شیرین شما باشیم. از شیرینی‌های سنتی و محبوب گرفته
-            تا محصولات مناسب صبحانه و میان‌وعده، اینجا می‌توانید با محصولات
-            ما آشنا شوید و برای دریافت قیمت و ثبت درخواست خود با ما در ارتباط باشید.
+            در کیک و اهری اوماج تلاش می‌کنیم با ارائه محصولات متنوع
+            و باکیفیت، لحظه‌های شیرین‌تری برای شما بسازیم.
+            برای اطلاع از قیمت و ثبت درخواست سفارش، فرم استعلام را
+            تکمیل کنید تا بتوانید درخواست خود را برای ما ارسال کنید.
           </p>
         </div>
       </div>
     </section>
 
-    <section class="products" id="products">
+    <section id="products">
       <div class="container">
         <div class="section-heading">
-          <small>محصولات ما</small>
-          <h2>محصولات کیک و اهری اوماج</h2>
-          <p>با محصولات متنوع ما آشنا شوید.</p>
+          <span>OUR PRODUCTS</span>
+          <h2>محصولات ما</h2>
+          <p>تنوعی از طعم‌های خوشمزه برای سلیقه‌های مختلف</p>
         </div>
 
-        <div class="product-grid">
-          <article class="product-card">
+        <div class="products-grid">
+          <article class="product">
             <div class="product-icon">✦</div>
             <h3>کشمشی</h3>
-            <p>محصولی خوش‌طعم و محبوب</p>
+            <p>شیرینی خوش‌طعم و دلچسب</p>
           </article>
 
-          <article class="product-card">
-            <div class="product-icon">❖</div>
+          <article class="product">
+            <div class="product-icon">✧</div>
             <h3>کیک یزدی</h3>
-            <p>شیرینی سنتی و دوست‌داشتنی</p>
+            <p>طعمی آشنا و دوست‌داشتنی</p>
           </article>
 
-          <article class="product-card">
-            <div class="product-icon">✧</div>
-            <h3>اهری</h3>
-            <p>از محصولات ویژه مجموعه</p>
-          </article>
-
-          <article class="product-card">
-            <div class="product-icon">◇</div>
-            <h3>کیک صبحانه</h3>
-            <p>انتخابی برای شروع روز</p>
-          </article>
-
-          <article class="product-card">
-            <div class="product-icon">✦</div>
-            <h3>پیتزا پیراشکی</h3>
-            <p>میان‌وعده‌ای خوشمزه</p>
-          </article>
-
-          <article class="product-card">
+          <article class="product">
             <div class="product-icon">❖</div>
-            <h3>نان زنجبیلی</h3>
-            <p>با عطر و طعم دلنشین</p>
+            <h3>اهری</h3>
+            <p>از طعم‌های محبوب و اصیل</p>
           </article>
 
-          <article class="product-card">
+          <article class="product">
+            <div class="product-icon">✦</div>
+            <h3>کیک صبحانه</h3>
+            <p>انتخابی خوشمزه برای شروع روز</p>
+          </article>
+
+          <article class="product">
+            <div class="product-icon">❖</div>
+            <h3>پیتزا پیراشکی</h3>
+            <p>میان‌وعده‌ای خوش‌طعم</p>
+          </article>
+
+          <article class="product">
             <div class="product-icon">✧</div>
-            <h3>زبان</h3>
-            <p>شیرینی محبوب و خوش‌طعم</p>
+            <h3>نان زنجبیلی</h3>
+            <p>عطری دلنشین و متفاوت</p>
           </article>
 
-          <article class="product-card">
-            <div class="product-icon">◇</div>
+          <article class="product">
+            <div class="product-icon">✦</div>
+            <h3>زبان</h3>
+            <p>شیرینی ترد و خوشمزه</p>
+          </article>
+
+          <article class="product">
+            <div class="product-icon">❖</div>
             <h3>بیسکوییت‌ها</h3>
-            <p>مناسب پذیرایی و میان‌وعده</p>
+            <p>مناسب برای پذیرایی و میان‌وعده</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="order-section" id="order">
+    <section class="order" id="order">
       <div class="container">
         <div class="section-heading">
-          <small>درخواست مشتریان</small>
-          <h2>استعلام قیمت و ثبت درخواست</h2>
-          <p>اطلاعات درخواست خود را وارد کنید تا متن سفارش برای ارسال آماده شود.</p>
+          <span>ORDER INQUIRY</span>
+          <h2>استعلام قیمت و سفارش</h2>
+          <p>اطلاعات درخواست خود را وارد کنید.</p>
         </div>
 
-        <div class="order-box">
+        <div class="order-wrapper">
           <form id="orderForm">
             <div class="form-grid">
 
               <div class="field">
-                <label for="customerName">نام و نام خانوادگی *</label>
-                <input id="customerName" type="text" placeholder="نام شما" required>
+                <label for="customerName">نام و نام خانوادگی</label>
+                <input id="customerName" type="text"
+                  placeholder="نام شما" required>
               </div>
 
               <div class="field">
-                <label for="customerPhone">شماره تماس *</label>
-                <input id="customerPhone" type="tel" inputmode="tel"
-                  placeholder="مثلاً 09123456789" required>
+                <label for="customerPhone">شماره تماس</label>
+                <input id="customerPhone" type="tel"
+                  inputmode="numeric" placeholder="09123456789" required>
               </div>
 
               <div class="field">
-                <label for="product">محصول موردنظر *</label>
-                <select id="product" required>
+                <label for="productName">محصول موردنظر</label>
+                <select id="productName" required>
                   <option value="">انتخاب محصول</option>
                   <option>کشمشی</option>
                   <option>کیک یزدی</option>
@@ -668,63 +636,76 @@
                   <option>نان زنجبیلی</option>
                   <option>زبان</option>
                   <option>بیسکوییت‌ها</option>
-                  <option>سایر محصولات</option>
                 </select>
               </div>
 
               <div class="field">
-                <label for="amount">مقدار یا تعداد *</label>
-                <input id="amount" type="text" placeholder="مثلاً ۳ کیلو یا ۵۰ عدد" required>
+                <label for="quantity">مقدار موردنیاز</label>
+                <input id="quantity" type="text"
+                  placeholder="مثلاً ۲ کیلو یا ۵۰ عدد" required>
               </div>
 
               <div class="field">
-                <label for="deliveryDate">تاریخ تحویل *</label>
+                <label for="deliveryDate">تاریخ تحویل</label>
                 <input id="deliveryDate" type="date" required>
               </div>
 
               <div class="field">
-                <label for="deliveryTime">ساعت تحویل *</label>
+                <label for="deliveryTime">ساعت تحویل</label>
                 <input id="deliveryTime" type="time" required>
               </div>
 
               <div class="field full">
-                <label for="details">توضیحات بیشتر</label>
-                <textarea id="details" placeholder="اگر توضیح خاصی دارید اینجا بنویسید..."></textarea>
+                <label for="description">توضیحات بیشتر</label>
+                <textarea id="description"
+                  placeholder="اگر توضیح خاصی دارید بنویسید..."></textarea>
               </div>
             </div>
 
-            <button class="button button-gold form-submit" type="submit">
-              آماده‌سازی پیام در روبیکا
+            <button class="btn btn-gold form-submit" type="submit">
+              آماده‌سازی پیام سفارش در روبیکا
             </button>
 
             <p class="form-note">
-              پس از آماده شدن متن سفارش، صفحه روبیکا باز می‌شود.
-              لازم است متن را در گفت‌وگوی قنادی جای‌گذاری و خودتان ارسال کنید.
+              پس از آماده‌شدن متن سفارش، آن را در گفت‌وگوی روبیکا ارسال کنید.
             </p>
           </form>
         </div>
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section id="contact">
       <div class="container">
         <div class="section-heading">
-          <small>راه‌های ارتباطی</small>
-          <h2>تماس با ما</h2>
-          <p>برای پرسش و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+          <span>CONTACT US</span>
+          <h2>راه‌های ارتباطی</h2>
+          <p>برای دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
         </div>
 
         <div class="contact-grid">
           <div class="contact-card">
-            <div class="product-icon">☎</div>
             <h3>شماره تماس</h3>
-            <a href="tel:09146163326" dir="ltr">09146163326</a>
+            <p>
+              <a href="tel:09146163326">09146163326</a>
+            </p>
           </div>
 
           <div class="contact-card">
-            <div class="product-icon">⌖</div>
-            <h3>نشانی قنادی</h3>
-            <p>خیابان بهار، نبش دانشگاه الزهرا، خیابان خرسندی، روبه‌روی دارالقرآن کوثر</p>
+            <h3>روبیکا</h3>
+            <p>
+              <a href="https://rubika.ir/H_Asgharivand1"
+                target="_blank" rel="noopener noreferrer">
+                ارتباط از طریق روبیکا
+              </a>
+            </p>
+          </div>
+
+          <div class="contact-card" style="grid-column: 1 / -1;">
+            <h3>آدرس قنادی</h3>
+            <p>
+              خیابان بهار، نبش دانشگاه الزهرا، خیابان خرسندی،
+              روبه‌روی دارالقرآن کوثر
+            </p>
           </div>
         </div>
       </div>
@@ -732,87 +713,70 @@
   </main>
 
   <footer>
-    <p><strong>کیک و اهری اوماج</strong></p>
-    <p>طعم اصالت، عطر تازگی</p>
-    <p class="footer-note">تمام حقوق این وب‌سایت محفوظ است.</p>
+    <div class="container">
+      طراحی‌شده برای <strong>کیک و اهری اوماج</strong>
+      <br>
+      تمامی حقوق محفوظ است.
+    </div>
   </footer>
 
   <script>
-    const menuButton = document.getElementById("menuButton");
-    const mainNav = document.getElementById("mainNav");
+    const orderForm = document.getElementById("orderForm");
 
-    menuButton.addEventListener("click", function () {
-      mainNav.classList.toggle("open");
-    });
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        mainNav.classList.remove("open");
-      });
-    });
-
-    const deliveryDate = document.getElementById("deliveryDate");
-    const today = new Date();
-    const localToday = new Date(
-      today.getTime() - today.getTimezoneOffset() * 60000
-    ).toISOString().split("T")[0];
-
-    deliveryDate.min = localToday;
-
-    document.getElementById("orderForm").addEventListener("submit", async function (event) {
+    orderForm.addEventListener("submit", async function(event) {
       event.preventDefault();
 
       const name = document.getElementById("customerName").value.trim();
       const phone = document.getElementById("customerPhone").value.trim();
-      const product = document.getElementById("product").value;
-      const amount = document.getElementById("amount").value.trim();
+      const product = document.getElementById("productName").value;
+      const quantity = document.getElementById("quantity").value.trim();
       const date = document.getElementById("deliveryDate").value;
       const time = document.getElementById("deliveryTime").value;
-      const details = document.getElementById("details").value.trim();
+      const description = document.getElementById("description").value.trim();
 
-      const normalizedPhone = phone.replace(/[\s-]/g, "");
+      const iranPhone = /^09\d{9}$/;
 
-      if (!/^(\+98|0098|0)?9\d{9}$/.test(normalizedPhone)) {
+      if (!iranPhone.test(phone)) {
         alert("لطفاً شماره موبایل معتبر وارد کنید.");
         return;
       }
 
-      if (date < localToday) {
-        alert("تاریخ تحویل نمی‌تواند در گذشته باشد.");
+      const selectedDate = new Date(date + "T00:00:00");
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      if (Number.isNaN(selectedDate.getTime()) || selectedDate < today) {
+        alert("تاریخ تحویل نمی‌تواند گذشته باشد.");
         return;
       }
 
       const message =
-`سلام، درخواست استعلام قیمت از سایت کیک و اهری اوماج:
+`سلام، وقت بخیر
+درخواست استعلام سفارش از سایت کیک و اهری اوماج
 
 نام مشتری: ${name}
 شماره تماس: ${phone}
 محصول: ${product}
-مقدار یا تعداد: ${amount}
+مقدار: ${quantity}
 تاریخ تحویل: ${date}
 ساعت تحویل: ${time}
-توضیحات: ${details || "ندارد"}
+توضیحات: ${description || "ندارد"}
 
 لطفاً قیمت و شرایط سفارش را اعلام بفرمایید.`;
 
-      let copied = false;
-
       try {
         await navigator.clipboard.writeText(message);
-        copied = true;
+        alert("متن سفارش کپی شد. وارد روبیکا شوید و متن را در گفت‌وگوی قنادی ارسال کنید.");
       } catch (error) {
-        copied = false;
+        window.prompt("متن سفارش را کپی کنید:", message);
       }
 
-      if (copied) {
-        alert("متن سفارش کپی شد. پس از باز شدن روبیکا، وارد گفت‌وگوی قنادی شوید و متن را جای‌گذاری و ارسال کنید.");
-      } else {
-        window.prompt("متن زیر را کپی کنید و در گفت‌وگوی قنادی در روبیکا بفرستید:", message);
-      }
-
-      window.location.href = "https://rubika.ir/H_Asgharivand1";
+      window.open(
+        "https://rubika.ir/H_Asgharivand1",
+        "_blank",
+        "noopener,noreferrer"
+      );
     });
   </script>
-
 </body>
 </html>
